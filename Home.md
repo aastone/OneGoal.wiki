@@ -25,13 +25,21 @@ others: todayCompleteFlag \ todayCompleteStatus \ todayCompleteTimes \ completeS
 START -> 1.create a new goal -> 2.add optional info (e.g. alert \ plan \ set a deadline) -> 3.change optional info -> 4.record daily complete status (todo, present something) -> 5.alert you -> 6.get things done -> OVER  
   
 1. Create a new goal  
-
+  Just type a goal name then save into CoreData, based on createDate  
 2. Add optional info  
-
+   Optional info: alert time \ plan \ deadline   
 3. Change optional info  
-
+  User can change optional info anytime he want?  
 4. Record daily complete status  
-
+   This needs real job, and you should plan it well before you start to write things about it.  
 5. Alert user  
-
+   Just alert user, and when user clicks into the app, should present the goal user clicked?  
 6. Get things done  
+   Finished, Unfinished but over, Unfinished but it's deadline, Unfinished but paused, Delete, Ongoing  
+
+
+  
+Is this the whole timeline with this App?  
+
+
+
