@@ -20,7 +20,7 @@ actualEndTime
 others: todayCompleteFlag \ todayCompleteStatus \ todayCompleteTimes \ completeStatus  
 
 ***
-# 流程
+# Schedules
 
 START -> 1.create a new goal -> 2.add optional info (e.g. alert \ plan \ set a deadline) -> 3.change optional info -> 4.record daily complete status (todo, present something) -> 5.alert you -> 6.get things done -> OVER  
   
@@ -31,7 +31,7 @@ START -> 1.create a new goal -> 2.add optional info (e.g. alert \ plan \ set a d
 3. Change optional info  
   User can change optional info anytime he want?  
 4. Record daily complete status  
-   This needs real job, and you should plan it well before you start to write things about it.  
+   This needs real work, and you should plan it well before you start to write things about it.  
 5. Alert user  
    Just alert user, and when user clicks into the app, should present the goal user clicked?  
 6. Get things done  
@@ -40,6 +40,5 @@ START -> 1.create a new goal -> 2.add optional info (e.g. alert \ plan \ set a d
 
   
 Is this the whole timeline with this App?  
-
 
 
