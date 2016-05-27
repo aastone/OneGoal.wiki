@@ -36,6 +36,12 @@ START -> 1.create a new goal -> 2.add optional info (e.g. alert \ plan \ set a d
    Just alert user, and when user clicks into the app, should present the goal user clicked?  
 6. Get things done  
    Finished, Unfinished but over, Unfinished but it's deadline, Unfinished but paused, Delete, Ongoing  
+  
+  
+Other issues:  
+* Add a widget in Notification Center (like daily record or other things)
+* Personal alert sound  
+* Share \ iCloud 
 
 
   
